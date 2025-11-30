@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Tree Research Services</title>
+    <meta name="description"
+        content="Professional family tree research services. Historical research, document analysis, and clean visual charts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Family Tree Research</a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#family-tree-services">Services</a></li>
+                <li><a href="#contact" class="nav-btn">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero reveal">
+        <div class="container hero-content">
+            <h1>Professional Family Tree Research</h1>
+            <p class="tagline">Uncover your history and preserve your family legacy</p>
+            <a href="#contact" class="cta-button">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section reveal">
+        <div class="container">
+            <h2 class="section-title">About the Service</h2>
+            <div class="split-layout">
+                <div class="about-text">
+                    <p class="about-content">My name is Yossi Elevitsky and I specialize in professional family tree
+                        research. I am dedicated to helping individuals and families uncover their roots and preserve
+                        their history for future generations.</p>
+                    <p class="about-content">With a focus on accuracy and detail, I provide comprehensive research
+                        services that turn fragmented information into a clear, documented family legacy.</p>
+                </div>
+                <div class="about-image">
+                    <img src="about-image.png" alt="Hands analyzing historical document" class="section-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Tree Services Section -->
+    <section id="family-tree-services" class="section services-section bg-alt reveal">
+        <div class="container">
+            <h2 class="section-title">Family Tree Research Services</h2>
+            <p class="section-intro">I help build and research family trees, including historical research, document
+                analysis, and clean visual charts.</p>
+
+            <div class="split-layout reverse">
+                <div class="features-list-container">
+                    <ul class="features-list">
+                        <li class="reveal-delay-1">
+                            <span class="check-icon">✓</span>
+                            <span>Family tree building from scratch</span>
+                        </li>
+                        <li class="reveal-delay-2">
+                            <span class="check-icon">✓</span>
+                            <span>Digitizing old documents</span>
+                        </li>
+                        <li class="reveal-delay-3">
+                            <span class="check-icon">✓</span>
+                            <span>Story summaries and timelines</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="services-image">
+                    <img src="family-tree-art.png" alt="Artistic family tree illustration" class="section-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section reveal">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm" action="mailto:yossielevitsky@gmail.com" method="post"
+                    enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="How can I help you?"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Email</button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <span class="icon">📧</span>
+                        <span>yossielevitsky@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💬</span>
+                        <span>+32 472 78 12 10</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Family Tree Research Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" title="Go to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
