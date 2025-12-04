@@ -360,71 +360,6 @@ body {
     padding: 2rem 0;
     text-align: center;
     color: var(--text-light);
-    font-size: 0.9rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-    .hero h1 {
-        font-size: 2.5rem;
-    }
-
-    .tagline {
-        font-size: 1.2rem;
-    }
-
-    .nav-links {
-        display: none;
-        /* Simple hide for now, could implement hamburger later if needed */
-    }
-
-    .mobile-menu-btn {
-        display: block;
-    }
-
-    /* Mobile Menu Implementation */
-    .nav-links.active {
-        display: flex;
-        flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: var(--bg-color);
-        padding: 2rem;
-        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-        gap: 1.5rem;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-    }
-
-    .bar {
-        display: block;
-        width: 25px;
-        height: 3px;
-        margin: 5px auto;
-        transition: all 0.3s ease-in-out;
-        background-color: var(--text-color);
-    }
-
-    /* Split Layout Mobile */
-    .split-layout {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-    }
-
-    .split-layout.reverse {
-        direction: ltr;
-    }
-
-    .about-content {
-        text-align: center;
-    }
-}
-
-/* Scroll Reveal Animations */
-.reveal {
-    opacity: 0;
     transform: translateY(30px);
     transition: all 0.8s ease;
 }
@@ -481,4 +416,167 @@ body {
 #backToTop:hover {
     background-color: var(--accent-color);
     transform: translateY(-5px);
+}
+
+/* Pricing Section */
+.pricing-section {
+    background-color: var(--bg-color);
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto 4rem;
+}
+
+.pricing-card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--primary-color);
+}
+
+.pricing-card.featured {
+    background: linear-gradient(145deg, var(--card-bg), rgba(212, 163, 115, 0.1));
+}
+
+.card-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-header h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.price-desc {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.check-icon.small {
+    width: 20px;
+    height: 20px;
+    font-size: 0.8rem;
+    margin-right: 0.8rem;
+    flex-shrink: 0;
+}
+
+/* Guarantee Box */
+.guarantee-box {
+    background: rgba(212, 163, 115, 0.05);
+    border: 1px solid rgba(212, 163, 115, 0.2);
+    border-radius: var(--radius);
+    padding: 2rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.guarantee-box h3 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.guarantee-features {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.g-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-light);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .tagline {
+        font-size: 1.2rem;
+    }
+
+    .nav-links {
+        display: none !important;
+    }
+
+    .mobile-menu-btn {
+        display: block !important;
+    }
+
+    /* Mobile Menu Implementation */
+    .nav-links.active {
+        display: flex !important;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--bg-color);
+        padding: 2rem;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        gap: 1.5rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        z-index: 1001;
+    }
+
+    .bar {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        transition: all 0.3s ease-in-out;
+        background-color: var(--text-color);
+    }
+
+    /* Split Layout Mobile */
+    .split-layout {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .split-layout.reverse {
+        direction: ltr;
+    }
+
+    .about-content {
+        text-align: center;
+    }
 }

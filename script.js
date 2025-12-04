@@ -39,31 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Form Submission Handler (UI Only)
-    const contactForm = document.getElementById('contactForm');
-    if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
 
-            // Get button to show feedback
-            const btn = contactForm.querySelector('button[type="submit"]');
-            const originalText = btn.innerText;
-
-            btn.innerText = 'Sent!';
-            btn.style.backgroundColor = '#4CAF50'; // Green for success
-
-            // Reset form
-            contactForm.reset();
-
-            // Revert button after 3 seconds
-            setTimeout(() => {
-                btn.innerText = originalText;
-                btn.style.backgroundColor = '';
-            }, 3000);
-
-            alert('Thank you for your message! This is a demo form.');
-        });
-    }
 
     // Scroll Reveal Animations
     const revealElements = document.querySelectorAll('.reveal, .reveal-delay-1, .reveal-delay-2, .reveal-delay-3, .reveal-delay-4');
